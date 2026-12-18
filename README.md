@@ -26,4 +26,4 @@ python3 -m http.server 8000
 3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
 4. Update the live URL below once published:
 
-- **Live URL**: `https://nyx-suk.github.io/<repo-name>/`
+- **Live URL**: `https://nyx-suk.github.io/resume-website/`
