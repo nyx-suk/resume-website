@@ -1,0 +1,7 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Assignment planning docs (keep out of public website repo)
+PA1_Resume_Website_Project_Plan.pdf
+PA1 Resume Website Prompt Pack (1).md

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Multi-page resume of Sukrutha Srigadde covering education, leadership, projects, technical skills, certifications, and achievements.">
+  <title>Sukrutha Srigadde — Resume</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">Sukrutha Srigadde</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container resume-document">
+    <!-- Resume Header & Quick Controls -->
+    <section class="resume-top" aria-labelledby="resume-name">
+      <div class="resume-top-main">
+        <h1 id="resume-name">Sukrutha Srigadde</h1>
+        <p class="resume-role">B.E. Computer Science Student &middot; Lead Event Manager, FOSS Cell CMRIT</p>
+        <ul class="contact-strip" aria-label="Contact information">
+          <li>Bengaluru, India</li>
+          <li><a href="mailto:sukrutha.srigadde@gmail.com">sukrutha.srigadde@gmail.com</a></li>
+          <li><a href="https://github.com/nyx-suk" target="_blank" rel="noopener noreferrer">github.com/nyx-suk</a></li>
+          <li><a href="https://www.linkedin.com/in/sukrutha-srigadde-93714039b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="resume-tools no-print">
+        <button type="button" id="print-resume-btn" class="btn btn-primary">Print / Save PDF</button>
+        <button type="button" id="toggle-all-details" class="btn btn-secondary" aria-expanded="true">Collapse Details</button>
+      </div>
+    </section>
+
+    <nav class="section-jump-nav no-print" aria-label="Resume sections">
+      <a href="#education">Education</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#achievements">Achievements</a>
+    </nav>
+
+    <!-- PAGE 1 CONTENT: Education & Leadership -->
+    <section id="education" class="resume-section reveal-section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3>CMR Institute of Technology, Bengaluru</h3>
+            <p class="entry-subtitle">Bachelor of Engineering (B.E.) in Computer Science</p>
+          </div>
+          <div class="entry-meta">
+            <span>Expected May 2028</span>
+            <strong>CGPA: 8.3</strong>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3>Narayana E-Techno School, Bengaluru</h3>
+            <p class="entry-subtitle">Class 12 (Senior Secondary)</p>
+          </div>
+          <div class="entry-meta">
+            <span>May 2024</span>
+            <strong>84.6%</strong>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3>KSVK International School</h3>
+            <p class="entry-subtitle">Class 10 (Secondary)</p>
+          </div>
+          <div class="entry-meta">
+            <span>2022</span>
+            <strong>86.6%</strong>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="leadership" class="resume-section reveal-section" aria-labelledby="leadership-heading">
+      <h2 id="leadership-heading">Leadership &amp; Campus Involvement</h2>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3>Lead Event Manager</h3>
+            <p class="entry-subtitle">FOSS Cell CMRIT</p>
+          </div>
+          <div class="entry-meta">
+            <span>2025 &ndash; Present</span>
+          </div>
+        </div>
+        <ul class="entry-list">
+          <li>Lead event planning and coordination for technical events, workshops, and open-source initiatives at FOSS Cell CMRIT.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div>
+            <h3>Event Manager</h3>
+            <p class="entry-subtitle">FOSS Cell CMRIT</p>
+          </div>
+          <div class="entry-meta">
+            <span>2024 &ndash; 2025</span>
+          </div>
+        </div>
+        <ul class="entry-list">
+          <li>Organised technical events, hands-on workshops, and open-source initiatives for students at CMRIT.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="resume-section reveal-section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <article class="entry project-entry">
+        <div class="entry-header">
+          <div>
+            <h3>WCAG Accessibility Auditor</h3>
+            <p class="entry-subtitle">Team of 2 &middot; Automated Web Accessibility Tool</p>
+          </div>
+          <div class="entry-meta">
+            <button type="button" class="toggle-details no-print" aria-expanded="true">Hide details</button>
+          </div>
+        </div>
+        <div class="details-panel">
+          <ul class="entry-list">
+            <li>Built an automated web accessibility auditor running axe checks, keyboard operability and keyboard-trap detection, and colour-contrast sampling.</li>
+            <li>Implemented evidence capture (screenshots, recordings, JSON test runs), SQLite persistence, and a web dashboard/API.</li>
+          </ul>
+          <p class="tech-line"><strong>Tech stack:</strong> TypeScript, Node.js, SQLite, axe, HTML, CSS, JavaScript, Docker (Fly.io/Render)</p>
+        </div>
+      </article>
+
+      <article class="entry project-entry">
+        <div class="entry-header">
+          <div>
+            <h3>ASHA Saathi</h3>
+            <p class="entry-subtitle">Team of 2 &middot; My Role: Frontend and UX</p>
+          </div>
+          <div class="entry-meta">
+            <button type="button" class="toggle-details no-print" aria-expanded="true">Hide details</button>
+          </div>
+        </div>
+        <div class="details-panel">
+          <ul class="entry-list">
+            <li>Built a voice-first visit recording prototype designed for ASHA community health workers.</li>
+            <li>Designed and implemented the frontend interface and user experience using browser speech APIs.</li>
+          </ul>
+          <p class="tech-line"><strong>Tech stack:</strong> React, Vite, Tailwind, Browser Speech APIs</p>
+        </div>
+      </article>
+
+      <article class="entry project-entry">
+        <div class="entry-header">
+          <div>
+            <h3>TRUSTTRACE</h3>
+            <p class="entry-subtitle">Team of 4 &middot; My Role: Cryptographic Core and Smart Contract</p>
+          </div>
+          <div class="entry-meta">
+            <button type="button" class="toggle-details no-print" aria-expanded="true">Hide details</button>
+          </div>
+        </div>
+        <div class="details-panel">
+          <ul class="entry-list">
+            <li>Developed the cryptographic core and Solidity smart contract for a tamper-evident logging system.</li>
+          </ul>
+          <p class="tech-line"><strong>Tech stack:</strong> Solidity</p>
+        </div>
+      </article>
+
+      <article class="entry project-entry">
+        <div class="entry-header">
+          <div>
+            <h3>InsightAnalyst <span class="tag">Prototype</span></h3>
+            <p class="entry-subtitle">Team of 2 &middot; Natural-Language Business Analytics Agent</p>
+          </div>
+          <div class="entry-meta">
+            <button type="button" class="toggle-details no-print" aria-expanded="true">Hide details</button>
+          </div>
+        </div>
+        <div class="details-panel">
+          <ul class="entry-list">
+            <li>Built an agentic natural-language business analytics application featuring a Streamlit interface and a golden-set evaluation suite.</li>
+          </ul>
+          <p class="tech-line"><strong>Tech stack:</strong> Python, LangGraph, SQLite, ChromaDB, Streamlit</p>
+        </div>
+      </article>
+
+      <article class="entry project-entry">
+        <div class="entry-header">
+          <div>
+            <h3>AgentOps Sentinel <span class="tag tag-progress">In progress</span></h3>
+            <p class="entry-subtitle">Team of 2 &middot; My Role: Backend and Agentic AI</p>
+          </div>
+          <div class="entry-meta">
+            <button type="button" class="toggle-details no-print" aria-expanded="true">Hide details</button>
+          </div>
+        </div>
+        <div class="details-panel">
+          <ul class="entry-list">
+            <li>Early-stage scaffold for an automated ops and fault-injection sentinel service organised across <code>sentinel/</code>, <code>target_app/</code>, <code>faults/</code>, <code>bench/</code>, <code>dashboard/</code>, and <code>client/</code>.</li>
+          </ul>
+          <p class="tech-line"><strong>Tech stack:</strong> Python (pytest), Docker, Docker Compose, GitHub Actions CI</p>
+        </div>
+      </article>
+
+      <article class="entry project-entry">
+        <div class="entry-header">
+          <div>
+            <h3>RAG Knowledge Assistant <span class="tag tag-progress">In progress</span></h3>
+            <p class="entry-subtitle">Solo Project</p>
+          </div>
+          <div class="entry-meta">
+            <button type="button" class="toggle-details no-print" aria-expanded="true">Hide details</button>
+          </div>
+        </div>
+        <div class="details-panel">
+          <ul class="entry-list">
+            <li>Developing a retrieval-based question answering assistant powered by vector retrieval and fast inference.</li>
+          </ul>
+          <p class="tech-line"><strong>Tech stack:</strong> Google Colab, Chroma DB, Groq</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- PAGE 2 CONTENT (Explicit print page break for multi-page resume output) -->
+    <section id="skills" class="resume-section page-break reveal-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+
+      <div class="skills-grid">
+        <article class="skill-group">
+          <h3>Languages</h3>
+          <ul class="skill-tags">
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>C</li>
+            <li>C++</li>
+            <li>Solidity</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3>Web &amp; Mobile</h3>
+          <ul class="skill-tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Tailwind</li>
+            <li>React</li>
+            <li>React Native</li>
+            <li>Vite</li>
+            <li>Node.js</li>
+            <li>FastAPI</li>
+            <li>Streamlit</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3>Data, AI &amp; ML</h3>
+          <ul class="skill-tags">
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Scikit-learn</li>
+            <li>Matplotlib</li>
+            <li>Seaborn</li>
+            <li>Jupyter Notebook</li>
+            <li>LangGraph</li>
+            <li>ChromaDB</li>
+            <li>Groq</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3>Databases, Testing &amp; Tools</h3>
+          <ul class="skill-tags">
+            <li>PostgreSQL</li>
+            <li>SQLite</li>
+            <li>SQLAlchemy</li>
+            <li>REST APIs</li>
+            <li>JWT</li>
+            <li>axe</li>
+            <li>pytest</li>
+            <li>Docker</li>
+            <li>Docker Compose</li>
+            <li>GitHub Actions</li>
+            <li>Redux</li>
+            <li>Git</li>
+            <li>GitHub</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="resume-section reveal-section" aria-labelledby="certifications-heading">
+      <h2 id="certifications-heading">Certifications</h2>
+      <ul class="dated-list">
+        <li>
+          <span><strong>Copado AI Certification</strong> &mdash; Copado</span>
+          <span class="muted">2026</span>
+        </li>
+        <li>
+          <span><strong>Retrieval Augmented Generation for Production with LangChain &amp; LlamaIndex</strong> &mdash; Activeloop</span>
+          <span class="muted">2025</span>
+        </li>
+        <li>
+          <span><strong>Python Mega Course</strong> &mdash; Udemy</span>
+          <span class="muted">2024</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="achievements" class="resume-section reveal-section" aria-labelledby="achievements-heading">
+      <h2 id="achievements-heading">Achievements &amp; Recognition</h2>
+      <ul class="dated-list">
+        <li>
+          <span><strong>Volunteer Recognition</strong> &mdash; Police Marshal Program</span>
+          <span class="muted">2025</span>
+        </li>
+        <li>
+          <span><strong>International Youth Math Challenge</strong> &mdash; Participant</span>
+          <span class="muted">2024</span>
+        </li>
+        <li>
+          <span><strong>Srinivasa Ramanujan Mathematical Competitions</strong> &mdash; Level 3 Qualifier</span>
+          <span class="muted">2024</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Sukrutha Srigadde &middot; Bengaluru</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="https://github.com/nyx-suk" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sukrutha-srigadde-93714039b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
